@@ -1,0 +1,7 @@
+my-calculator/
+├── public/
+│   └── index.html       # Основной HTML
+├── src/
+│   ├── app.js           # Логика калькулятора
+│   └── styles.css       # Стили (опционально)
+└── vercel.json          # Конфиг Vercel
